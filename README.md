@@ -13,7 +13,7 @@
   <br><sub>A full Level 1 run, recorded from the game (sped up 1.6×)</sub>
 </p>
 
-> **About this repository:** this is a rebuild of my **COS20007 Object-Oriented Programming** project (Sep–Dec 2024), recreated from the original game design and documentation. The original version received the **top-scorer award** for the unit. This rebuild was written with the help of an AI coding assistant.
+> **About this repository:** this is one of my **COS20007 Object-Oriented Programming** project (Sep–Dec 2024)
 
 ---
 
